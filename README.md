@@ -147,3 +147,13 @@ npm test
 - Python SDK: https://github.com/GikyAPI/gikyapi-python
 - ComfyUI Nodes: https://github.com/GikyAPI/comfyui-gikyapi
 - Support: support@gikyapi.com
+
+## Glama MCP Server Listing
+
+Browse tools, inspect quality scores, or test online with MCP Inspector on Glama:
+
+[![Giky API MCP server](https://glama.ai/mcp/servers/@GikyAPI/gikyapi-mcp/badge)](https://glama.ai/mcp/servers/@GikyAPI/gikyapi-mcp)
+
+- Live Glama Directory Page: https://glama.ai/mcp/servers/@GikyAPI/gikyapi-mcp
+- Live LobeHub Marketplace Page: https://lobehub.com/mcp/gikyapi-gikyapi-mcp
+- Live MCPBundles Marketplace Page: https://www.mcpbundles.com/skills/gikyapi-mcp-678d9e6bb9
