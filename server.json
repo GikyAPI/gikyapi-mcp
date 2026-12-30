@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.GikyAPI/gikyapi-mcp",
+  "name": "com.gikyapi/gikyapi-mcp",
   "title": "Giky API MCP Server",
-  "description": "Unified AI image, video, music & 3D generation MCP server (54 live models: Seedance 2.5, Kling 4.0, Sora 2, Veo 3.1, Wan 3.0, Midjourney, Nano Banana 3, Suno, Udio) with pre-submit budget fuses and async task polling.",
-  "version": "1.0.0",
-  "websiteUrl": "https://gikyapi.com/mcp-server/",
+  "description": "Unified pay-as-you-go MCP server for 54+ AI video, image & music models (Seedance, Veo, Sora, Flux).",
   "repository": {
     "url": "https://github.com/GikyAPI/gikyapi-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://gikyapi.com",
+  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",
