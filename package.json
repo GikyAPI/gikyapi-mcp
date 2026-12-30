@@ -1,0 +1,52 @@
+{
+  "name": "gikyapi-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official zero-dependency MCP Server (Hosted Streamable HTTP + Local Stdio) and CLI for Giky API \u2014 54 live AI image, video, music & 3D models.",
+  "license": "MIT",
+  "homepage": "https://gikyapi.com/mcp-server/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GikyAPI/gikyapi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GikyAPI/gikyapi-mcp/issues"
+  },
+  "bin": {
+    "giky": "./giky-cli.mjs",
+    "gikyapi-mcp": "./giky-cli.mjs"
+  },
+  "files": [
+    "giky-cli.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test.mjs",
+    "mcp": "node ./giky-cli.mjs mcp"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "giky",
+    "gikyapi",
+    "ai-video-api",
+    "ai-image-api",
+    "seedance",
+    "seedream",
+    "kling",
+    "nano-banana",
+    "sora",
+    "veo",
+    "suno",
+    "udio",
+    "claude-code",
+    "cursor"
+  ],
+  "dependencies": {}
+}
