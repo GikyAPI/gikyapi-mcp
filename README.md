@@ -1,5 +1,8 @@
 # Giky API MCP Server & CLI (`gikyapi-mcp`)
 
+**Languages**: English | [日本語](docs/i18n/README.ja.md) | [한국어](docs/i18n/README.ko.md) | [Русский](docs/i18n/README.ru.md) | [Español](docs/i18n/README.es.md) | [Deutsch](docs/i18n/README.de.md) | [Français](docs/i18n/README.fr.md) | [Português (BR)](docs/i18n/README.pt-BR.md) | [繁體中文](docs/i18n/README.zh-TW.md)
+
+
 [![Featured on Open Source Alternatives](https://www.opensourcealternatives.to/badge.svg)](https://www.opensourcealternatives.to/)
 
 Official **Hosted Streamable HTTP MCP Server** (`https://gikyapi.com/mcp`), **Local Non-Blocking Stdio MCP Server** (`node giky-cli.mjs mcp`), and **Zero-Dependency CLI** for **[Giky API](https://gikyapi.com/)**.
