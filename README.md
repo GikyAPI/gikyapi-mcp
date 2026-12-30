@@ -1,5 +1,7 @@
 # Giky API MCP Server & CLI (`gikyapi-mcp`)
 
+[![Featured on Open Source Alternatives](https://www.opensourcealternatives.to/badge.svg)](https://www.opensourcealternatives.to/)
+
 Official **Hosted Streamable HTTP MCP Server** (`https://gikyapi.com/mcp`), **Local Non-Blocking Stdio MCP Server** (`node giky-cli.mjs mcp`), and **Zero-Dependency CLI** for **[Giky API](https://gikyapi.com/)**.
 
 Run **54 live multimodal AI models** — including **Seedance 2.5 / 2.0**, **Kling 4.0**, **Sora 2**, **Veo 3.1**, **Wan 3.0**, **MiniMax H3**, **Nano Banana 3**, **GPT Image 2.5**, **Midjourney**, **Seedream 5**, **Adobe Firefly**, **Magnific**, **Remini**, **AI Lip Sync**, **AI Talking Avatar**, **AI Video Dubbing**, **Text/Image-to-3D**, **Suno**, and **Udio** — directly from **Claude Code, Claude Desktop, Cursor, Codex, VS Code, Windsurf, Cline, and Gemini CLI**.
