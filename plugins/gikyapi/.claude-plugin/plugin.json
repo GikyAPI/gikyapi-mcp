@@ -1,0 +1,24 @@
+{
+  "name": "gikyapi",
+  "version": "1.0.0",
+  "description": "Generate AI videos, images, music, audio, and 3D assets from Grok Build or Claude Code using Giky API (Seedance 2.5, Kling 4.0, Veo 3.1, Sora 2, Wan 3.0, Nano Banana 3, Seedream 5, Midjourney, Suno, Udio) on one pay-as-you-go API key. Failed generations are not billed.",
+  "author": {
+    "name": "Giky API",
+    "email": "support@gikyapi.com",
+    "url": "https://gikyapi.com"
+  },
+  "homepage": "https://gikyapi.com/docs/mcp/",
+  "repository": "https://github.com/GikyAPI/gikyapi-mcp",
+  "license": "MIT",
+  "keywords": [
+    "gikyapi",
+    "giky",
+    "video",
+    "image",
+    "music",
+    "seedance",
+    "kling",
+    "nano-banana",
+    "mcp"
+  ]
+}
