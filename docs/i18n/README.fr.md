@@ -3,6 +3,8 @@ Connecter des agents de développement comme **Claude Code, Cursor ou Windsurf**
 Avec **`com.gikyapi/gikyapi-mcp`**, [Giky API](https://gikyapi.com/) propose un serveur MCP distant Streamable HTTP enregistré dans le **Registre Officiel MCP (`registry.modelcontextprotocol.io`)** afin d'orchestrer **54+ modèles multimodaux** via un seul endpoint et une seule API REST asynchrone.
 
 ## Spécifications vérifiées
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 - **ID Officiel MCP Registry** : `com.gikyapi/gikyapi-mcp` ([consulter l'entrée officielle](https://registry.modelcontextprotocol.io/v0.1/servers/com.gikyapi%2Fgikyapi-mcp/versions/latest))
 - **Endpoint distant Streamable HTTP** : `https://gikyapi.com/mcp` (zéro installation locale requise)

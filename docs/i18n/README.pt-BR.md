@@ -1,4 +1,6 @@
 # Como conectar 54+ modelos de vídeo, imagem e música de IA no Claude Code e Cursor via MCP oficial (`com.gikyapi/gikyapi-mcp`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 Ao integrar modelos generativos de vídeo, imagem e áudio (**Veo 3.1, Sora 2, Kling 3.0, Seedance 2.0, Wan 2.7, Nano Banana Pro, Flux, Suno v5**) em agentes de código ou pipelines de produção, o maior gargalo costuma ser manter várias chaves de API, formatos diferentes de polling assíncrono e faturamento fragmentado.
 

@@ -3,6 +3,8 @@ Wer KI-Coding-Agenten wie **Claude Code, Cursor oder Windsurf** mit modernen Vid
 Mit **`com.gikyapi/gikyapi-mcp`** stellt [Giky API](https://gikyapi.com/) einen im **Official MCP Registry (`registry.modelcontextprotocol.io`)** DNS-verifizierten Streamable-HTTP-MCP-Server bereit, über den **54+ multimodale KI-Modelle** einheitlich angesteuert werden können.
 
 ## Technische Eckdaten
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 - **Offizielle MCP Registry ID**: `com.gikyapi/gikyapi-mcp` ([Registry-Eintrag](https://registry.modelcontextprotocol.io/v0.1/servers/com.gikyapi%2Fgikyapi-mcp/versions/latest))
 - **Remote MCP Endpoint**: `https://gikyapi.com/mcp` (Streamable HTTP, keine lokale Installation nötig)

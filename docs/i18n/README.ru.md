@@ -1,4 +1,6 @@
 # Подключение 54+ моделей генерации видео, изображений и музыки через официальный MCP-сервер (`com.gikyapi/gikyapi-mcp`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 Если вы используете **Claude Code, Cursor, Windsurf** или собираете автоматизации на Python/n8n, подключение нескольких моделей генерации видео и изображений (**Veo 3.1, Sora 2, Kling 3.0, Seedance 2.0, Wan 2.7, Nano Banana Pro, Suno v5**) обычно превращается в поддержку десятка разных API-ключей, несовместимых схем асинхронного опроса и отдельных балансов.
 
