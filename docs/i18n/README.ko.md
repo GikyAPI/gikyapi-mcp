@@ -3,6 +3,8 @@ AI 코딩 에이전트(Claude Code, Cursor, Windsurf)나 백엔드 파이프라�
 이 글에서는 **공식 MCP 레지스트리(`registry.modelcontextprotocol.io`)**에 등록된 원격 Streamable HTTP MCP 서버 **`com.gikyapi/gikyapi-mcp`** ([Giky API](https://gikyapi.com/))를 사용해 **단 하나의 API 키와 설정으로 54개 이상의 AI 영상·이미지·음악 모델을 통합 호출하는 실전 방법**을 정리합니다.
 
 ## 핵심 스펙 요약
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 - **공식 MCP 레지스트리 ID**: `com.gikyapi/gikyapi-mcp` ([레지스트리 메타데이터 확인](https://registry.modelcontextprotocol.io/v0.1/servers/com.gikyapi%2Fgikyapi-mcp/versions/latest))
 - **원격 MCP 엔드포인트**: `https://gikyapi.com/mcp` (로컬 설치 불필요, Streamable HTTP 지원)

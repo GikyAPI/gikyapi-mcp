@@ -1,4 +1,6 @@
 # 用官方 MCP 註冊表（`com.gikyapi/gikyapi-mcp`）一次串接 54+ 款 AI 影片、圖片與音樂生成模型（繁體中文開發指南）
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 在實務上整合 **Veo 3.1、Sora 2、Kling 3.0、Seedance 2.0、Wan 2.7、Nano Banana Pro、Suno v5** 等多模態生成模型時，開發團隊最常遇到的痛點是：每家廠商的 API Key、非同步輪詢格式、錯誤處理與儲值帳單都不一樣。
 

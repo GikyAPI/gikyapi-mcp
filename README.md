@@ -4,6 +4,8 @@
 
 
 [![Featured on Open Source Alternatives](https://www.opensourcealternatives.to/badge.svg)](https://www.opensourcealternatives.to/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 Official **Hosted Streamable HTTP MCP Server** (`https://gikyapi.com/mcp`), **Local Non-Blocking Stdio MCP Server** (`node giky-cli.mjs mcp`), and **Zero-Dependency CLI** for **[Giky API](https://gikyapi.com/)**.
 

@@ -3,6 +3,8 @@ Claude Code・Cursor・Windsurf のような AI コーディングエージェ�
 本記事では、**公式 MCP レジストリ (`registry.modelcontextprotocol.io`)** に登録済みのリモート MCP サーバー **`com.gikyapi/gikyapi-mcp`**（[Giky API](https://gikyapi.com/)）を使い、1 つの設定ファイルと 1 つの API キーで **54 以上のマルチモーダル生成モデル** を Claude Code / Cursor / Python から統一的に呼び出す手順を解説します。
 
 ## なぜマルチモーダル生成に MCP サーバーを使うのか
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gikyapi-gikyapi-mcp-4f88dc4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gikyapi-gikyapi-mcp-4f88dc4b)
+
 
 AI エージェント開発やコンテンツ制作の自動化パイプラインでは、次の 3 つがボトルネックになりがちです。
 
